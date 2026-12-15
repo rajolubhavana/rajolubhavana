@@ -1,140 +1,142 @@
 
+<!-- ========================================= -->
+<!-- BHAVANA.OS | PERSONAL PROFILE             -->
+<!-- ========================================= -->
+
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="BHAVANA.OS"/>
+<img src="assets/digital-flower.webp"
+     width="100%"
+     alt="Digital particle flower"/>
 
-# BHAVANA.
+</div>
 
-### CREATIVE DEVELOPER IN PROGRESS
+<div align="center">
 
-**Building things. Breaking patterns. Creating ideas.**
+# BHAVANA.OS
 
-`DESIGN` · `CODE` · `TECHNOLOGY` · `CURIOSITY`
+`CREATIVE DEVELOPER` · `TECH ENTHUSIAST` · `EXPLORER`
 
-[GitHub](https://github.com/rajolubhavana)
+*Where code meets creativity.*
 
 </div>
 
 ---
 
-## 01 / THE PERSON BEHIND THE CODE
+<table>
+<tr>
+<td width="58%" valign="top">
+
+### 01 / ABOUT ME
 
 Hey, I'm **Bhavana**.
 
-A student, developer and creative explorer interested in the intersection of technology and design.
+A student, developer and creative explorer interested in the intersection of technology, design and imagination.
 
 I enjoy experimenting with ideas, understanding how things work, and turning concepts into something tangible.
 
-Currently exploring:
+I believe technology is not just about solving problems. It's also about creating things that make people curious.
 
-- Web development and creative interfaces
-- Artificial intelligence and machine learning
-- Image processing and pixel manipulation
-- UI/UX and visual experimentation
-
-I believe good technology should not only work well.
-It should also feel thoughtful.
-
----
-
-## 02 / CURRENTLY
+### 02 / CURRENTLY
 
 ```text
-IDENTITY       : DEVELOPER IN PROGRESS
-FOCUS          : DEVELOPMENT + DESIGN
-LEARNING       : PYTHON / JAVASCRIPT
-EXPLORING      : AI / ML / IMAGE PROCESSING
-EXPERIMENTING  : CREATIVE TECHNOLOGY
-STATUS         : ALWAYS CURIOUS
+USER       : BHAVANA
+STATUS     : LEARNING & BUILDING
+FOCUS      : DEVELOPMENT
+EXPLORING  : AI / ML
+INTEREST   : CREATIVE TECHNOLOGY
+MODE       : ALWAYS CURIOUS
 ```
 
+### 03 / INTERESTS
+
+- Web development
+- Machine learning
+- Image processing
+- Creative coding
+- Visual design
+
+</td>
+
+<td width="42%" valign="top">
+
+<img src="assets/digital-flower.webp"
+     width="100%"
+     alt="Glowing digital flower artwork"/>
+
+</td>
+</tr>
+</table>
+
 ---
 
-## 03 / TECH ARSENAL
+## 04 / TECH ARSENAL
 
 <div align="center">
 
-### LANGUAGES
-
-<img src="https://skillicons.dev/icons?i=python,html,css,js" alt="Python HTML CSS JavaScript"/>
+<img src="https://skillicons.dev/icons?i=python,html,css,js" alt="Technologies"/>
 
 </div>
 
 ---
 
-## 04 / SELECTED EXPERIMENTS
+## 05 / SELECTED PROJECTS
 
-### 01. SCAM DETECTION ML
+### 01 — SCAM DETECTION ML
 
-`PYTHON` · `MACHINE LEARNING` · `SECURITY`
+`PYTHON` `MACHINE LEARNING` `SECURITY`
 
-Exploring machine learning to identify potentially fraudulent messages and detect scam patterns.
+An ML-based project exploring the detection of potentially fraudulent messages through pattern analysis and scam classification.
 
-[View project](https://github.com/rajolubhavana/YOUR_SCAM_DETECTOR_REPO)
-
----
-
-### 02. PIXEL MANIPULATION
-
-`PYTHON` · `IMAGE PROCESSING` · `EXPERIMENTATION`
-
-A creative exploration of manipulating digital images at the pixel level.
-
-[View project](https://github.com/rajolubhavana/YOUR_PIXEL_MANIPULATION_REPO)
+[EXPLORE PROJECT →](https://github.com/rajolubhavana/YOUR_SCAM_DETECTOR_REPO)
 
 ---
 
-## 05 / BEYOND THE SCREEN
+### 02 — PIXEL MANIPULATION
 
-Not everything happens in a code editor.
+`PYTHON` `IMAGE PROCESSING` `DIGITAL ART`
+
+An exploration of digital images through pixel-level manipulation and image processing techniques.
+
+[EXPLORE PROJECT →](https://github.com/rajolubhavana/YOUR_PIXEL_MANIPULATION_REPO)
+
+---
+
+## 06 / BEYOND CODE
+
+Not everything happens inside a code editor.
+
+I enjoy exploring:
 
 - Pencil sketching and illustrations
-- Visual design and UI experiments
+- Visual design and creative experiments
 - Handmade crafts and embroidery
-- Creative concepts and digital storytelling
-
-**A little creativity goes a long way.**
+- Digital storytelling
 
 ---
 
-## 06 / GITHUB ACTIVITY
+## 07 / GITHUB ACTIVITY
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rajolubhavana&show_icons=true&hide_border=true&bg_color=0D0F12&title_color=B8A2E5&text_color=E8E7E4&icon_color=A9C49A" height="155" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api?username=rajolubhavana&show_icons=true&hide_border=true&bg_color=090A0C&title_color=B6D5D8&text_color=E5E1D9&icon_color=C5A987" height="160" alt="GitHub statistics"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajolubhavana&layout=compact&hide_border=true&bg_color=0D0F12&title_color=B8A2E5&text_color=E8E7E4" height="155" alt="Most used languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajolubhavana&layout=compact&hide_border=true&bg_color=090A0C&title_color=B6D5D8&text_color=E5E1D9" height="160" alt="Most used languages"/>
 
 </div>
 
 ---
 
-## 07 / THE DETECTIVE
-
 <div align="center">
 
-<img src="assets/kili-exe.png" width="160" alt="Kili.exe detective mascot"/>
+```text
+bhavana@system:~$ echo "Still learning. Always creating."
 
-### KILI.EXE
+> STILL LEARNING.
+> ALWAYS CREATING.
+> END OF FILE.
+```
 
-*Observing. Investigating. Debugging.*
-
-Your friendly digital detective, keeping an eye on the little details.
-
-</div>
-
----
-
-## 08 / CONNECT
-
-<div align="center">
-
-[GitHub Profile](https://github.com/rajolubhavana)
-
-<br/>
-
-**"Still learning. Always creating."**
-
-<sub>BHAVANA.OS · END OF FILE · VERSION 1.0</sub>
+**BHAVANA.OS © 2026**
 
 </div>
