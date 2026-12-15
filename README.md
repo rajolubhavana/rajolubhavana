@@ -6,7 +6,7 @@
 
 <div align="center">
 
-# BHAVANA.OS
+# MY GROUND
 
 `CREATIVE DEVELOPER` · `TECH ENTHUSIAST` · `DIGITAL EXPLORER`
 
@@ -22,7 +22,7 @@
 <tr>
 <td width="58%" valign="middle">
 
-## 01 / WHO AM I?
+##  WHO AM I?
 
 Hey, I'm **Bhavana**!
 
@@ -38,7 +38,7 @@ Currently exploring the worlds of:
 - Artificial Intelligence & Machine Learning
 - Web development
 - Creative coding & digital art
-- Image processing & pixel manipulation
+  
 
 **My philosophy?**
 
@@ -52,7 +52,6 @@ Learn something. Break something (ethically). Build something better.
      width="100%"
      alt="Digital particle flower"/>
 
-<sub>01 / BEAUTY IN THE BITS</sub>
 
 </td>
 </tr>
@@ -60,7 +59,7 @@ Learn something. Break something (ethically). Build something better.
 
 ---
 
-## 02 / SYSTEM INFORMATION
+##  SYSTEM INFORMATION
 
 ```bash
 ┌──(bhavana㉿bhavana-os)-[~]
@@ -81,7 +80,7 @@ Consistently curious.
 
 ---
 
-## 03 / THE INTEREST DIRECTORY
+##  THE INTEREST DIRECTORY
 
 ```text
 /
@@ -107,7 +106,7 @@ Consistently curious.
 
 ---
 
-## 04 / TECH ARSENAL
+##  TECH ARSENAL
 
 **Languages & Technologies**
 
@@ -125,7 +124,7 @@ Consistently curious.
 
 ---
 
-## 05 / SELECTED PROJECTS
+##  SELECTED PROJECTS
 
 ### [01] SCAM DETECTION ML
 
@@ -135,7 +134,6 @@ An ML-based project focused on identifying potentially fraudulent messages throu
 
 **Mission:** Make suspicious messages a little less suspiciously successful.
 
-[→ EXPLORE PROJECT](https://github.com/rajolubhavana)
 
 ---
 
@@ -149,11 +147,11 @@ An experiment in manipulating image data, understanding pixel values and creatin
 
 **Mission:** Because apparently even pixels need a makeover.
 
-[→ EXPLORE PROJECT](https://github.com/rajolubhavana)
+
 
 ---
 
-## 06 / THE CREATIVE ARCHIVE
+##  THE CREATIVE ARCHIVE
 
 *Not everything needs to be a coding project.*
 
@@ -169,20 +167,11 @@ Some things are made just because they look interesting.
      width="100%"
      alt="ASCII flower artwork"/>
 
-**01 / ASCII BOTANICAL**
 
-`ASCII ART` · `DIGITAL EXPERIMENT`
 
-</td>
-<td width="50%" align="center">
 
-<img src="assets/fragile-things.webp"
-     width="100%"
-     alt="Fragile things still fly butterfly poster"/>
 
-**02 / FRAGILE THINGS STILL FLY**
 
-`HALFTONE` · `VISUAL STORYTELLING`
 
 </td>
 </tr>
@@ -192,7 +181,7 @@ Some things are made just because they look interesting.
 
 ---
 
-## 07 / OUTSIDE THE TERMINAL
+##  OUTSIDE THE TERMINAL
 
 Things I enjoy beyond the code editor:
 
@@ -206,7 +195,7 @@ Basically, if it involves creating something, I'm probably interested.
 
 ---
 
-## 08 / GITHUB ACTIVITY
+##  GITHUB ACTIVITY
 
 <div align="center">
 
@@ -216,45 +205,3 @@ Basically, if it involves creating something, I'm probably interested.
 
 </div>
 
----
-
-## 09 / RANDOM ACCESS MEMORY
-
-```text
-[ THINGS CURRENTLY RUNNING IN MY BRAIN ]
-
-> Is this a bug or a feature?
-> Let me just try one more thing.
-> Why does it work? Don't touch it.
-> One more tutorial and I'll understand everything.
-> Google is my co-developer.
-> 5 minutes of coding = 3 hours of debugging.
-```
-
----
-
-## 10 / FINAL TRANSMISSION
-
-<div align="center">
-
-*Fragile things still fly.*
-
-*Curious minds still explore.*
-
-*And unfinished projects still count as character development.*
-
-```text
-bhavana@system:~$ echo "See you in the next commit."
-
-> KEEP LEARNING.
-> KEEP CREATING.
-> STAY CURIOUS.
-
-[ END OF TRANSMISSION ]
-```
-
-**BHAVANA.OS © 2026**
-
-`MADE WITH CURIOSITY, COFFEE & TOO MANY OPEN TABS.`
-
-</div>
