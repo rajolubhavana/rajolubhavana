@@ -1,207 +1,139 @@
-
-<!-- ========================================= -->
-<!--              MY GROUND                    -->
-<!--        PERSONAL DIGITAL ARCHIVE           -->
-<!-- ========================================= -->
-
+```markdown
 <div align="center">
 
-# MY GROUND
+# `BHAVANA.OS`
 
-`CREATIVE DEVELOPER` · `TECH ENTHUSIAST` · `DIGITAL EXPLORER`
+### `curious mind. questionable sleep schedule.`
 
-**Curious mind. Questionable sleep schedule.**
+**Building things, breaking things (ethically), and figuring things out.**
 
-*Building things, breaking things (ethically), and figuring things out.*
+<br>
+
+<img src="https://raw.githubusercontent.com/rajolubhavana/rajolubhavana/main/assets/digital-flower.webp" alt="Digital flower artwork" width="430">
+
+<br>
+
+`[ SYSTEM ONLINE ]` &nbsp; `CREATIVE MODE: ENABLED` &nbsp; `COFFEE.EXE: RUNNING`
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="58%" valign="middle">
+## `01 / WHO AM I?`
 
-##  WHO AM I?
+Hey, I'm **Bhavana** — an engineering student exploring the intersection of technology, creativity, and a little bit of chaos.
 
-Hey, I'm **Bhavana**!
-
-A student, developer, curious internet wanderer and professional overthinker.
-
-I like exploring the intersection of technology, creativity and the occasional 3 AM idea that probably could have waited until morning.
-
-I'm interested in understanding how things work, why they work, and occasionally how they can be made cooler.
-
-Currently exploring the worlds of:
-
-- Cybersecurity & digital privacy
-- Artificial Intelligence & Machine Learning
-- Web development
-- Creative coding & digital art
-  
-
-**My philosophy?**
-
-Learn something. Break something (ethically). Build something better.
-
-</td>
-
-<td width="42%" align="center" valign="middle">
-
-<img src="assets/digital-flower.webp"
-     width="100%"
-     alt="Digital particle flower"/>
-
-
-</td>
-</tr>
-</table>
-
----
-
-##  SYSTEM INFORMATION
-
-```bash
-┌──(bhavana㉿bhavana-os)-[~]
-└─$ whoami
-
-Name       : Bhavana
-Occupation : Student / Developer
-Mindset    : Curious by default
-Status     : Under construction
-Location   : Somewhere between logic & creativity
-
-└─$ cat current_mood.txt
-
-Currently learning.
-Occasionally confused.
-Consistently curious.
-```
-
----
-
-##  THE INTEREST DIRECTORY
+I enjoy experimenting with code, understanding how things work, and turning random ideas into actual projects.
 
 ```text
-/
-├── cybersecurity/
-│   ├── digital-privacy
-│   ├── ethical-hacking
-│   └── security-awareness
-│
-├── artificial-intelligence/
-│   ├── machine-learning
-│   └── intelligent-systems
-│
-├── development/
-│   ├── web-development
-│   └── creative-coding
-│
-└── creative-space/
-    ├── pixel-art
-    ├── image-manipulation
-    ├── visual-design
-    └── random-ideas
+> currently learning
+  ├── Cybersecurity
+  ├── Machine Learning
+  ├── Web Development
+  └── Creative Coding
+
+> personal motto
+  └── Learn something. Break something (ethically).
+      Build something better.
 ```
 
 ---
 
-##  TECH ARSENAL
+## `02 / THE TOOLKIT`
 
 **Languages & Technologies**
 
-<div align="center">
+<p>
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode" alt="Technology icons">
+</p>
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js" alt="Python HTML CSS JavaScript"/>
-
-</div>
-
-**Currently exploring**
-
-`CYBERSECURITY` · `MACHINE LEARNING` · `IMAGE PROCESSING`
-
-*Still learning. Not claiming to know everything. Yet.*
+**Currently exploring:** cybersecurity, creative web experiences, machine learning, and visual experiments with code.
 
 ---
 
-##  SELECTED PROJECTS
+## `03 / SELECTED EXPERIMENTS`
 
-### [01] SCAM DETECTION ML
+A few things I've been building and exploring.
 
-`PYTHON` `MACHINE LEARNING` `CYBERSECURITY`
+| PROJECT | DESCRIPTION |
+|:--|:--|
+| **Scam Detection** | An ML-based project exploring how machine learning can identify suspicious messages. |
+| **Pixel Manipulation** | Experimenting with images, pixels, and creative transformations through code. |
 
-An ML-based project focused on identifying potentially fraudulent messages through classification and pattern analysis.
-
-**Mission:** Make suspicious messages a little less suspiciously successful.
-
-
----
-
-### [02] PIXEL MANIPULATION
-
-`PYTHON` `IMAGE PROCESSING` `CREATIVE CODING`
-
-Exploring digital images at their smallest level: pixels.
-
-An experiment in manipulating image data, understanding pixel values and creating visual transformations through code.
-
-**Mission:** Because apparently even pixels need a makeover.
-
-
+> More experiments loading... `404: finished projects not found`
 
 ---
 
-##  THE CREATIVE ARCHIVE
+## `04 / CREATIVE ARCHIVE`
 
-*Not everything needs to be a coding project.*
-
-Some things are made just because they look interesting.
+Not everything has to be functional. Some things just need to exist.
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%" align="center">
+<img src="https://raw.githubusercontent.com/rajolubhavana/rajolubhavana/main/assets/ascii-flower.webp" alt="ASCII flower artwork" width="350">
 
-<img src="assets/ascii-flower.webp"
-     width="100%"
-     alt="ASCII flower artwork"/>
+<br>
 
+`// a little art between lines of code`
 
+<br><br>
 
+<img src="https://raw.githubusercontent.com/rajolubhavana/rajolubhavana/main/assets/fragile-things.webp" alt="Fragile things still fly artwork" width="500">
 
+<br>
 
-
-
-</td>
-</tr>
-</table>
+*Fragile things still fly.*
 
 </div>
 
 ---
 
-##  OUTSIDE THE TERMINAL
+## `05 / OUTSIDE THE TERMINAL`
 
-Things I enjoy beyond the code editor:
+When I'm not debugging something, I'm probably:
 
-- ✏️ Pencil sketching and illustrations
-- 🎨 Visual design and creative experiments
-- 🧵 Embroidery, crafts and handmade things
-- 🧩 Solving problems and exploring random ideas
-- 🌱 Environmental activities and creative initiatives
-
-Basically, if it involves creating something, I'm probably interested.
+- Sketching ideas on paper.
+- Exploring digital art and visual design.
+- Making things with embroidery floss.
+- Finding new ways to learn and experiment.
+- Collecting ideas for projects I may or may not finish.
 
 ---
 
-##  GITHUB ACTIVITY
+## `06 / GITHUB ACTIVITY`
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rajolubhavana&show_icons=true&hide_border=true&bg_color=090A0C&title_color=B9D6D4&text_color=E5E1D9&icon_color=C6A987" height="165" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api?username=rajolubhavana&show_icons=true&hide_border=true&theme=transparent&title_color=7DD3FC&text_color=C9D1D9&icon_color=F0B86E" height="165" alt="GitHub statistics">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajolubhavana&layout=compact&hide_border=true&bg_color=090A0C&title_color=B9D6D4&text_color=E5E1D9" height="165" alt="Most used languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajolubhavana&layout=compact&hide_border=true&theme=transparent&title_color=7DD3FC&text_color=C9D1D9" height="165" alt="Most used languages">
 
 </div>
 
+---
+
+## `07 / RANDOM ACCESS MEMORY`
+
+```text
+[ THINKING... ]
+
+Is this a bug or a feature?
+Why does it work? Don't touch it.
+5 minutes of coding = 3 hours of debugging.
+Brain.exe has stopped responding.
+
+[ END OF TRANSMISSION ]
+```
+
+---
+
+<div align="center">
+
+### `THANKS FOR STOPPING BY.`
+
+*Stay curious. Keep creating. Don't forget to save your work.*
+
+`BHAVANA.OS © 2026`
+
+</div>
+```
