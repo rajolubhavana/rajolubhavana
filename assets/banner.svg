@@ -1,0 +1,68 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="300"
+     viewBox="0 0 1200 300">
+
+  <defs>
+    <pattern id="grid" width="32" height="32"
+             patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32"
+            fill="none" stroke="#343943"
+            stroke-width="0.7" opacity=".45"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset="0" stop-color="#0D0F12"/>
+      <stop offset="1" stop-color="#191C22"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#fade)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+
+  <rect x="26" y="25" width="1148" height="250"
+        fill="none" stroke="#50545C"/>
+
+  <text x="55" y="65" fill="#B8A2E5"
+        font-family="monospace" font-size="12"
+        letter-spacing="3">
+    BHAVANA.OS / SYSTEM 001
+  </text>
+
+  <text x="55" y="155" fill="#E8E7E4"
+        font-family="Georgia, serif"
+        font-size="76" font-weight="bold">
+    BHAVANA.
+  </text>
+
+  <text x="59" y="194" fill="#B8A2E5"
+        font-family="monospace" font-size="15"
+        letter-spacing="3">
+    CREATIVE DEVELOPER IN PROGRESS
+  </text>
+
+  <text x="59" y="237" fill="#9CA0A8"
+        font-family="monospace" font-size="12">
+    DESIGN / CODE / CURIOSITY
+  </text>
+
+  <g transform="translate(1000 150)">
+    <circle r="82" fill="none"
+            stroke="#B8A2E5" opacity=".35"/>
+    <circle r="65" fill="none"
+            stroke="#A9C49A" opacity=".45"
+            stroke-dasharray="4 8"/>
+    <circle r="8" fill="#B8A2E5"/>
+    <text x="0" y="108" text-anchor="middle"
+          fill="#9CA0A8" font-family="monospace"
+          font-size="11">
+      SYSTEM ONLINE
+    </text>
+  </g>
+
+  <text x="1140" y="258" text-anchor="end"
+        fill="#6E737D" font-family="monospace"
+        font-size="10">
+    VERSION 1.0
+  </text>
+
+</svg>
