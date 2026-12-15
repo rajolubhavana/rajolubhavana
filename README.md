@@ -1,25 +1,16 @@
-```markdown
 <div align="center">
 
-# `BHAVANA.OS`
+# `MY.GROUND`
 
-### `curious mind. questionable sleep schedule.`
-
-**Building things, breaking things (ethically), and figuring things out.**
-
-<br>
-
-<img src="https://raw.githubusercontent.com/rajolubhavana/rajolubhavana/main/assets/digital-flower.webp" alt="Digital flower artwork" width="430">
-
-<br>
-
-`[ SYSTEM ONLINE ]` &nbsp; `CREATIVE MODE: ENABLED` &nbsp; `COFFEE.EXE: RUNNING`
+*curious mind. questionable sleep schedule.*
 
 </div>
 
----
+<table>
+<tr>
+<td width="55%" valign="middle">
 
-## `01 / WHO AM I?`
+## ` WHO AM I?`
 
 Hey, I'm **Bhavana** — an engineering student exploring the intersection of technology, creativity, and a little bit of chaos.
 
@@ -27,33 +18,49 @@ I enjoy experimenting with code, understanding how things work, and turning rand
 
 ```text
 > currently learning
+
   ├── Cybersecurity
   ├── Machine Learning
   ├── Web Development
   └── Creative Coding
 
 > personal motto
-  └── Learn something. Break something (ethically).
-      Build something better.
+
+  Learn something.
+  Break something (ethically).
+  Build something better.
 ```
+
+</td>
+<td width="45%" align="center" valign="middle">
+
+<img src="https://raw.githubusercontent.com/rajolubhavana/rajolubhavana/main/assets/digital-flower.webp" alt="Digital flower" width="100%">
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+`[ SYSTEM ONLINE ]` · `CREATIVE MODE: ENABLED` · `COFFEE.EXE: RUNNING`
+
+</div>
 
 ---
 
-## `02 / THE TOOLKIT`
+## ` THE TOOLKIT`
 
 **Languages & Technologies**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode" alt="Technology icons">
+<img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode" alt="Technology icons">
 </p>
 
-**Currently exploring:** cybersecurity, creative web experiences, machine learning, and visual experiments with code.
+Currently exploring cybersecurity, creative web experiences, machine learning, and visual experiments with code.
 
 ---
 
-## `03 / SELECTED EXPERIMENTS`
-
-A few things I've been building and exploring.
+## ` SELECTED EXPERIMENTS`
 
 | PROJECT | DESCRIPTION |
 |:--|:--|
@@ -64,33 +71,7 @@ A few things I've been building and exploring.
 
 ---
 
-## `04 / CREATIVE ARCHIVE`
-
-Not everything has to be functional. Some things just need to exist.
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/rajolubhavana/rajolubhavana/main/assets/ascii-flower.webp" alt="ASCII flower artwork" width="350">
-
-<br>
-
-`// a little art between lines of code`
-
-<br><br>
-
-<img src="https://raw.githubusercontent.com/rajolubhavana/rajolubhavana/main/assets/fragile-things.webp" alt="Fragile things still fly artwork" width="500">
-
-<br>
-
-*Fragile things still fly.*
-
-</div>
-
----
-
-## `05 / OUTSIDE THE TERMINAL`
-
-When I'm not debugging something, I'm probably:
+## `OUTSIDE THE TERMINAL`
 
 - Sketching ideas on paper.
 - Exploring digital art and visual design.
@@ -100,7 +81,7 @@ When I'm not debugging something, I'm probably:
 
 ---
 
-## `06 / GITHUB ACTIVITY`
+## ` GITHUB ACTIVITY`
 
 <div align="center">
 
@@ -112,7 +93,7 @@ When I'm not debugging something, I'm probably:
 
 ---
 
-## `07 / RANDOM ACCESS MEMORY`
+##  RANDOM ACCESS MEMORY`
 
 ```text
 [ THINKING... ]
@@ -129,11 +110,10 @@ Brain.exe has stopped responding.
 
 <div align="center">
 
-### `THANKS FOR STOPPING BY.`
+### THANKS FOR STOPPING BY.
 
 *Stay curious. Keep creating. Don't forget to save your work.*
 
-`BHAVANA.OS © 2026`
+`WITH.LOVE © 2026`
 
 </div>
-```
